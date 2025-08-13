@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Search Results for "{{SEARCH_QUERY}}" - {{SEO_TITLE}}</title>
+    <meta name="description" content="Search results for {{SEARCH_QUERY}}" />
+    <meta name="robots" content="noindex, follow" />
+
+    <!-- Styles -->
+    {{TAILWIND_CSS}}
+  </head>
+  <body>
+    {{_header.html}}
+
+    <main>
+      <div>
+        <!-- Search Header -->
+        <header>
+          <h1>Search Results</h1>
+          <p>Results for: <strong>"{{SEARCH_QUERY}}"</strong></p>
+        </header>
+
+        <!-- Search Form -->
+        <div>
+          <form action="/search" method="get">
+            <input
+              type="search"
+              name="s"
+              placeholder="Search for posts, pages..."
+              value="{{SEARCH_QUERY}}"
+              autofocus
+            />
+            <button type="submit">Search</button>
+          </form>
+        </div>
+
+        <!-- Search Results -->
+        <div>{{SEARCH_RESULTS}}</div>
+
+        <!-- Pagination -->
+        <div>{{SEARCH_PAGINATION}}</div>
+      </div>
+    </main>
+
+    {{_footer.html}}
+  </body>
+</html>

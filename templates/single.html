@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  {{_head.html}}
+
+  <body>
+    {{_header.html}}
+
+    <main>
+      <article>
+        <img src="{{CONTENT_FEATURED_IMAGE}}" alt="{{CONTENT_TITLE}}" />
+
+        <header>
+          <h1>{{CONTENT_TITLE}}</h1>
+
+          <div>
+            <time datetime="{{CONTENT_DATE}}"> {{CONTENT_DATE}} </time>
+            <span> By {{CONTENT_AUTHOR}} </span>
+          </div>
+        </header>
+
+        <!-- Article Content -->
+        <div>{{CONTENT_BODY}}</div>
+      </article>
+    </main>
+
+    {{_footer.html}}
+  </body>
+</html>

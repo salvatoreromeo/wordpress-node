@@ -1,0 +1,25 @@
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{SEO_TITLE}}</title>
+  <meta name="description" content="{{SEO_DESCRIPTION}}" />
+  <meta name="keywords" content="{{SEO_KEYWORDS}}" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="{{SEO_OG_TITLE}}" />
+  <meta property="og:description" content="{{SEO_OG_DESCRIPTION}}" />
+  <meta property="og:image" content="{{SEO_OG_IMAGE}}" />
+  <meta property="og:url" content="{{CURRENT_URL}}" />
+  <meta property="og:type" content="website" />
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+    {{SEO_SCHEMA}}
+  </script>
+
+  <!-- Canonical -->
+  <link rel="canonical" href="{{SEO_CANONICAL}}" />
+
+  <!-- Styles -->
+  {{TAILWIND_CSS}}
+</head>

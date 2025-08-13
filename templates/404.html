@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page Not Found - 404</title>
+    <meta
+      name="description"
+      content="The page you're looking for could not be found."
+    />
+    <meta name="robots" content="noindex, follow" />
+
+    <!-- Styles -->
+    {{TAILWIND_CSS}}
+  </head>
+  <body>
+    {{_header.html}}
+
+    <main>
+      <div>
+        <div>
+          <!-- Error Icon -->
+          <div>
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9.172 16.172a4 4 0 015.656 0M9 12h6m-6-4h6m2 5.291A7.962 7.962 0 0112 15c-2.34 0-4.467-.881-6.08-2.33M15 11.25a5.25 5.25 0 01-5.25-5.25M12 2v2.25"
+              ></path>
+            </svg>
+          </div>
+
+          <!-- Error Message -->
+          <h1>404 - Page Not Found</h1>
+          <p>The page you're looking for doesn't exist or has been moved.</p>
+
+          <!-- Error Details (Development only) -->
+          <div>
+            <p>{{ERROR_MESSAGE}}</p>
+            <pre>{{ERROR_STACK}}</pre>
+          </div>
+
+          <!-- Actions -->
+          <div>
+            <a href="/"> Go Home </a>
+            <button onclick="history.back()">Go Back</button>
+          </div>
+
+          <!-- Search -->
+          <div>
+            <p>Try searching for what you need:</p>
+            <form action="/search" method="get">
+              <input type="search" name="s" placeholder="Search..." />
+              <button type="submit">Search</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    {{_footer.html}}
+  </body>
+</html>

@@ -1,0 +1,7 @@
+.env
+
+/.idea/
+/wordpress/db_data/
+/wordpress/wp-app/
+/wordpress/wp-data/
+node_modules

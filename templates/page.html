@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  {{_head.html}}
+
+  <body>
+    {{_header.html}}
+
+    <main>
+      <div>
+        <!-- Page Header -->
+        <header>
+          <h1>{{CONTENT_TITLE}}</h1>
+
+          <div>
+            <time datetime="{{CONTENT_DATE}}">
+              Last updated: {{CONTENT_DATE}}
+            </time>
+          </div>
+        </header>
+
+        <!-- Page Content -->
+        <div>{{CONTENT_BODY}}</div>
+      </div>
+    </main>
+
+    {{_footer.html}}
+  </body>
+</html>
